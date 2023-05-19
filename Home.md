@@ -17,7 +17,7 @@
 
 ##### - 代码实现
 
-[中序表达式转后序表达式 (PolandNotation.java)](./blob/master/src/main/java/com/tzuxin/datastructures/stack/PolandNotation.java)
+[中序表达式转后序表达式 (PolandNotation.java)](../blob/master/src/main/java/com/tzuxin/datastructures/stack/PolandNotation.java)
 
 
 
@@ -28,7 +28,7 @@
 
 [循环队列 (CircleArrayList.java)
 
-[](./blob/master/src/main/java/com/tzuxin/datastructures/queue/CircleArrayList.java)
+[](../blob/master/src/main/java/com/tzuxin/datastructures/queue/CircleArrayList.java)
 
 ## 3) 递归
 
@@ -38,7 +38,7 @@
 
 ##### - 代码实现
 
-[迷宫回溯问题(Maze.java)](./blob/master/src/main/java/com/tzuxin/datastructures/recurrence/Maze.java)
+[迷宫回溯问题(Maze.java)](../blob/master/src/main/java/com/tzuxin/datastructures/recurrence/Maze.java)
 
 
 
@@ -46,7 +46,7 @@
 
 ##### - 代码实现
 
-[八皇后问题(Queen8.java)](./blob/master/src/main/java/com/tzuxin/datastructures/recurrence/Queen8.java)
+[八皇后问题(Queen8.java)](../blob/master/src/main/java/com/tzuxin/datastructures/recurrence/Queen8.java)
 
 
 
@@ -54,7 +54,7 @@
 
 #### - 代码实现
 
-**[HashTableDemo.java](./blob/master/src/main/java/com/tzuxin/datastructures/recurrence/HashTableDemo.java)**
+**[HashTableDemo.java](../blob/master/src/main/java/com/tzuxin/datastructures/recurrence/HashTableDemo.java)**
 
 
 
@@ -68,7 +68,7 @@
 
 #### 树的常用术语
 
-![image-20230413133237718](./blob/master/README.assets/image-20230413133237718-1363967.png)
+![image-20230413133237718](../blob/master/README.assets/image-20230413133237718-1363967.png)
 
 树的常用术语(结合示意图理解):
 
@@ -101,7 +101,7 @@
 
 #### - 代码实现
 
-[二叉树(Binary Tree)](./blob/master/src/main/java/com/tzuxin/datastructures/tree/BinaryTreeDemo.java)
+[二叉树(Binary Tree)](../blob/master/src/main/java/com/tzuxin/datastructures/tree/BinaryTreeDemo.java)
 
 
 
@@ -113,7 +113,7 @@
 
 从数据存储来看，数组存储方式和树的存储方式可以相互转换，即**数组可以转换成树，树也可以转换成数组**。
 
-![image-20230413133635625](./blob/master/README.assets/image-20230413133635625.png)
+![image-20230413133635625](../blob/master/README.assets/image-20230413133635625.png)
 
 #### 顺序存储二叉树的特点:
 
@@ -127,7 +127,7 @@
 
 #### - 代码实现
 
-[顺序存储二叉树(Array Binary Tree)](./blob/master/src/main/java/com/tzuxin/datastructures/tree/ArrayBinaryTreeDemo.java)
+[顺序存储二叉树(Array Binary Tree)](../blob/master/src/main/java/com/tzuxin/datastructures/tree/ArrayBinaryTreeDemo.java)
 
 
 
@@ -149,13 +149,13 @@
 
 #### 应用案例
 
-![image-20230413133949841](./blob/master/README.assets/image-20230413133949841.png)
+![image-20230413133949841](../blob/master/README.assets/image-20230413133949841.png)
 
 
 
 ##### - 代码实现
 
-[线索二叉树(Threaded Binary Tree)](./blob/master/src/main/java/com/tzuxin/datastructures/tree/threadedbinarytree/ThreadedBinaryTreeDemo.java)
+[线索二叉树(Threaded Binary Tree)](../blob/master/src/main/java/com/tzuxin/datastructures/tree/threadedbinarytree/ThreadedBinaryTreeDemo.java)
 
 
 
@@ -178,7 +178,7 @@
 
 #### - 代码实现
 
-[哈夫曼树(Huffman Tree)](./blob/master/src/main/java/com/tzuxin/datastructures/tree/huffmantree/HuffmanTree.java)
+[哈夫曼树(Huffman Tree)](../blob/master/src/main/java/com/tzuxin/datastructures/tree/huffmantree/HuffmanTree.java)
 
 
 
@@ -195,7 +195,7 @@
 
 #### 原理
 
-![image-20230413134552284](./blob/master/README.assets/image-20230413134552284.png)
+![image-20230413134552284](../blob/master/README.assets/image-20230413134552284.png)
 
 
 
@@ -215,7 +215,7 @@
 
 ##### - 代码实现
 
-[数据压缩(哈夫曼编码 Huffman Code)](./blob/master/src/main/java/com/tzuxin/datastructures/tree/huffmancode/HuffmanCode.java)
+[数据压缩(哈夫曼编码 Huffman Code)](../blob/master/src/main/java/com/tzuxin/datastructures/tree/huffmancode/HuffmanCode.java)
 
 
 
@@ -231,13 +231,13 @@
 
 比如 (7, 3, 10, 12, 5, 1, 9) ，对应的二叉排序树为:
 
-![image-20230413135128246](./blob/master/README.assets/image-20230413135128246.png)
+![image-20230413135128246](../blob/master/README.assets/image-20230413135128246.png)
 
 
 
 #### - 代码实现
 
-[二叉排序树(Binary Sort Tree)](./blob/master/src/main/java/com/tzuxin/datastructures/tree/binarysorttree/BinarySortTree.java)
+[二叉排序树(Binary Sort Tree)](../blob/master/src/main/java/com/tzuxin/datastructures/tree/binarysorttree/BinarySortTree.java)
 
 
 
@@ -255,13 +255,13 @@
 
 #### 左旋转
 
-![image-20230413135653179](./blob/master/README.assets/image-20230413135653179.png)
+![image-20230413135653179](../blob/master/README.assets/image-20230413135653179.png)
 
 
 
 #### 右旋转
 
-![image-20230413142349138](./blob/master/README.assets/image-20230413142349138.png)
+![image-20230413142349138](../blob/master/README.assets/image-20230413142349138.png)
 
 
 
@@ -273,7 +273,7 @@
 
 #### - 代码实现
 
-[平衡二叉树(AVL Tree)](./blob/master/src/main/java/com/tzuxin/datastructures/tree/avl/AVLTree.java)
+[平衡二叉树(AVL Tree)](../blob/master/src/main/java/com/tzuxin/datastructures/tree/avl/AVLTree.java)
 
 
 
@@ -287,7 +287,7 @@
 
 二叉树的**操作效率较高**，但是也存在问题, 请看下面的二叉树
 
-![image-20230415095935783](./blob/master/README.assets/image-20230415095935783.png)
+![image-20230415095935783](../blob/master/README.assets/image-20230415095935783.png)
 
 二叉树需要加载到内存的，如果二叉树的节点少，没有什么问题，但是如果二叉树的**节点很多**，就存在如下问题:
 
@@ -301,7 +301,7 @@
 
 1. 在二叉树中，每个节点有数据项，最多有两个子节点。如果允许每个节点可以有更多的数据项和更多的子节点，就是多叉树(multiway tree)
 2. **2-3树**，**2-3-4树**就是多叉树，多叉树通过重新组织节点，**减少树的高度**，能对二叉树进行优化。
-3. 举例说明(下面2-3树就是一颗多叉树)![image-20230415100123512](./blob/master/README.assets/image-20230415100123512.png)
+3. 举例说明(下面2-3树就是一颗多叉树)![image-20230415100123512](../blob/master/README.assets/image-20230415100123512.png)
 
 
 
@@ -309,7 +309,7 @@
 
 B 树通过重新组织节点，降低树的高度，并且减少 i/o 读写次数来提升效率。
 
-![image-20230415100158197](./blob/master/README.assets/image-20230415100158197.png)
+![image-20230415100158197](../blob/master/README.assets/image-20230415100158197.png)
 
 1. 如图B树通过**重新组织节点，降低了树的高度**；
 
@@ -337,7 +337,7 @@ B 树通过重新组织节点，降低树的高度，并且减少 i/o 读写次�
 
 将数列{16, 24, 12, 32, 14, 26, 34, 10, 8, 28, 38, 20} 构建成 2-3 树，并保证数据插入的大小顺序。
 
-![image-20230415100357105](./blob/master/README.assets/image-20230415100357105.png)
+![image-20230415100357105](../blob/master/README.assets/image-20230415100357105.png)
 
 
 
@@ -356,7 +356,7 @@ B 树通过重新组织节点，降低树的高度，并且减少 i/o 读写次�
 
 除了 23 树，还有 234 树等，概念和 23 树类似，也是一种 B 树。 如图:
 
-![image-20230415100547302](./blob/master/README.assets/image-20230415100547302.png)
+![image-20230415100547302](../blob/master/README.assets/image-20230415100547302.png)
 
 
 
@@ -368,7 +368,7 @@ B 树通过重新组织节点，降低树的高度，并且减少 i/o 读写次�
 
 前面已经介绍了 2-3 树和 2-3-4 树，他们就是 B 树(英语:B-tree 也写成 B-树)， Mysql 的索引是基于 B 树或者 B+树的，如图:
 
-![image-20230415100720994](./blob/master/README.assets/image-20230415100720994.png)
+![image-20230415100720994](../blob/master/README.assets/image-20230415100720994.png)
 
 对上图的说明:
 
@@ -384,7 +384,7 @@ B 树通过重新组织节点，降低树的高度，并且减少 i/o 读写次�
 
 B+树是 B 树的变体，也是一种多路搜索树。
 
-![image-20230415100926261](./blob/master/README.assets/image-20230415100926261.png)
+![image-20230415100926261](../blob/master/README.assets/image-20230415100926261.png)
 
 对上图的说明:
 
@@ -408,7 +408,7 @@ B+树是 B 树的变体，也是一种多路搜索树。
 
 B*树是 B+树的变体，在 B+树的非根和非叶子结点再增加指向兄弟的指针。
 
-![image-20230415101130246](./blob/master/README.assets/image-20230415101130246.png)
+![image-20230415101130246](../blob/master/README.assets/image-20230415101130246.png)
 
 **B*树的说明:**
 
@@ -424,7 +424,7 @@ B*树是 B+树的变体，在 B+树的非根和非叶子结点再增加指向兄
 
 ### 图的遍历
 
-![image-20230413142456350](./blob/master/README.assets/image-20230413142456350.png)
+![image-20230413142456350](../blob/master/README.assets/image-20230413142456350.png)
 
 
 
@@ -501,7 +501,7 @@ private void dfs(boolean[] isVisited, int i){
 
 #### - 代码实现
 
-[图(Graph)](./blob/master/src/main/java/com/tzuxin/datastructures/graph/Graph.java)
+[图(Graph)](../blob/master/src/main/java/com/tzuxin/datastructures/graph/Graph.java)
 
 
 
@@ -524,7 +524,7 @@ private void dfs(boolean[] isVisited, int i){
 
 插入排序(Insertion Sorting)的基本思想是:**把 n 个待排序的元素看成为一个有序表和一个无序表**，开始时**有序表中只包含一个元素**，无序表中包含有 **n-1 个元素**，排序过程中每次从无序表中取出第一个元素，把它的排 序码依次与有序表元素的排序码进行比较，将它插入到有序表中的适当位置，使之成为新的有序表。
 
-![image-20230413110601543](./blob/master/README.assets/image-20230413110601543.png)
+![image-20230413110601543](../blob/master/README.assets/image-20230413110601543.png)
 
 #### - 代码实现
 
@@ -575,13 +575,13 @@ public static void insertionSort(int[] arr) {
 
 
 
-![image-20230413111140722](./blob/master/README.assets/image-20230413111140722.png)
+![image-20230413111140722](../blob/master/README.assets/image-20230413111140722.png)
 
 
 
 #### - 代码实现
 
-[希尔排序(Shell Sort)](./blob/master/src/main/java/com/tzuxin/datastructures/sort/ShellSort.java)
+[希尔排序(Shell Sort)](../blob/master/src/main/java/com/tzuxin/datastructures/sort/ShellSort.java)
 
 ```java
 /**
@@ -620,13 +620,13 @@ public static void shellSort(int[] arr) {
 
 选择排序(select sorting)也是一种简单的排序方法。它的基本思想是:第一次从 arr[0]~arr[n-1]中选取最小值，与 arr[0]交换，第二次从 arr[1]~arr[n-1]中选取最小值，与 arr[1]交换，第三次从 arr[2]~arr[n-1]中选取最小值，与 arr[2] 交换，...，第 i 次从 arr[i-1]~arr[n-1]中选取最小值，与 arr[i-1]交换，..., 第 n-1 次从 arr[n-2]~arr[n-1]中选取最小值， 与 arr[n-2]交换，总共通过 n-1 次，得到一个按排序码从小到大排列的有序序列。
 
-![image-20230413105445642](./blob/master/README.assets/image-20230413105445642.png)
+![image-20230413105445642](../blob/master/README.assets/image-20230413105445642.png)
 
 
 
 #### - 代码实现
 
-[简单选择排序(Select Sort)](./blob/master/src/main/java/com/tzuxin/datastructures/sort/SelectSort.java)
+[简单选择排序(Select Sort)](../blob/master/src/main/java/com/tzuxin/datastructures/sort/SelectSort.java)
 
 ```java
 /**
@@ -690,7 +690,7 @@ public static void selectSort(int[] arr){
 
 #### - 代码实现
 
-[堆排序(Heap Sort)](./blob/master/src/main/java/com/tzuxin/datastructures/sort/HeapSort)
+[堆排序(Heap Sort)](../blob/master/src/main/java/com/tzuxin/datastructures/sort/HeapSort)
 
 ```java
 
@@ -764,7 +764,7 @@ public static void adjustHeap(int[] arr, int i, int len) {
 
 ##### 代码实现
 
-##### [冒泡排序(Bubble Sorting)](./blob/master/src/main/java/com/tzuxin/datastructures/sort/BubbleSort.java)
+##### [冒泡排序(Bubble Sorting)](../blob/master/src/main/java/com/tzuxin/datastructures/sort/BubbleSort.java)
 
 ```java
 /**
@@ -806,11 +806,11 @@ public static void bubbleSort(int[] arr){
 
 
 
-![image-20230413111249584](./blob/master/README.assets/image-20230413111249584.png)
+![image-20230413111249584](../blob/master/README.assets/image-20230413111249584.png)
 
 ##### 代码实现
 
-##### [快速排序(Quick Sort)](./blob/master/src/main/java/com/tzuxin/datastructures/sort/QuickSort.java)
+##### [快速排序(Quick Sort)](../blob/master/src/main/java/com/tzuxin/datastructures/sort/QuickSort.java)
 
 ```java
 /**
@@ -864,13 +864,13 @@ public static void bubbleSort(int[] arr){
 
 归并排序(MERGE-SORT)是利用归并的思想实现的排序方法，该算法采用经典的**分治(divide-and-conquer) 策略**(分治法将问题分(divide)成一些**小的问题然后递归求解**，而治(conquer)的阶段则将分的阶段得到的各答案"修补"在一起，即分而治之)。
 
-![image-20230413111527835](./blob/master/README.assets/image-20230413111527835.png)
+![image-20230413111527835](../blob/master/README.assets/image-20230413111527835.png)
 
 
 
 #### -代码实现
 
-[归并排序(Merge Sort)](./blob/master/src/main/java/com/tzuxin/datastructures/sort/MergeSort.java)
+[归并排序(Merge Sort)](../blob/master/src/main/java/com/tzuxin/datastructures/sort/MergeSort.java)
 
 ```java
 /**
@@ -943,7 +943,7 @@ public static void merge(int[] arr, int left, int right, int mid, int[] temp) {
 
 #### - 代码实现
 
-[基数排序(Radix Sort)](./blob/master/src/main/java/com/tzuxin/datastructures/sort/RadixSort.java)
+[基数排序(Radix Sort)](../blob/master/src/main/java/com/tzuxin/datastructures/sort/RadixSort.java)
 
 ```java
 /**
@@ -994,7 +994,7 @@ public static void radixSort(int[] arr) {
 
 #### - 代码实现
 
-[二分查找(Binary Search)](./blob/master/src/main/java/com/tzuxin/datastructures/search/BinarySearch.java)
+[二分查找(Binary Search)](../blob/master/src/main/java/com/tzuxin/datastructures/search/BinarySearch.java)
 
 ```java
 /**
@@ -1038,7 +1038,7 @@ public static int binarySearch(int[] arr, int left, int right, int num) {
 
 #### - 代码实现
 
-[差值查找(Difference Search)](./blob/master/src/main/java/com/tzuxin/datastructures/search/DifferenceSearch.java)
+[差值查找(Difference Search)](../blob/master/src/main/java/com/tzuxin/datastructures/search/DifferenceSearch.java)
 
 ```java
 /**
@@ -1076,7 +1076,7 @@ public static int differenceSearch(int[] arr, int left, int right, int num) {
 
 #### - 代码实现
 
-[斐波那契(黄金分割法)查找(Fibonacci Search)](./blob/master/src/main/java/com/tzuxin/datastructures/search/FibonacciSearch.java)
+[斐波那契(黄金分割法)查找(Fibonacci Search)](../blob/master/src/main/java/com/tzuxin/datastructures/search/FibonacciSearch.java)
 
 ```java
 /**
@@ -1576,7 +1576,7 @@ public void prim(Graph graph, int v) {
 
 ##### 算法图解
 
-![image-20230411194903150](./blob/master/README.assets/image-20230411194903150.png)
+![image-20230411194903150](../blob/master/README.assets/image-20230411194903150.png)
 
 第 1步：将边**<E,F>**加入 R 中。边<E,F>的权值最小，因此将它加入到最小生成树结果 R 中。
 
@@ -1608,7 +1608,7 @@ public void prim(Graph graph, int v) {
 
 ##### 判断是否构成回路
 
-![image-20230411195552638](./blob/master/README.assets/image-20230411195552638.png)
+![image-20230411195552638](../blob/master/README.assets/image-20230411195552638.png)
 
 在将<E,F><C,D> <D,E>加入到最小生成树 R 中之后，这几条边的顶点就都有了终点:
 
@@ -1703,7 +1703,7 @@ public int getEnd(int[] ends, int i) {
 
 ##### 问题
 
-![image-20230412183653890](./blob/master/README.assets/image-20230412183653890.png)
+![image-20230412183653890](../blob/master/README.assets/image-20230412183653890.png)
 
 求一个点到其他点的最短路径。
 
@@ -1797,7 +1797,7 @@ public static void floyd(Graph graph) {
 1. 马踏棋盘算法也被称为骑士周游问题
 2. 将马随机放在国际象棋的 8X8 棋盘 Board\[0~7]\[0~7]的某个方格中，马按走棋规则(马走日字)进行移动。要求每个方格只进入一次，走遍棋盘上全部 64 个方格
 
-![image-20230412195353939](./blob/master/README.assets/image-20230412195353939.png)
+![image-20230412195353939](../blob/master/README.assets/image-20230412195353939.png)
 
 #### 代码实现
 
