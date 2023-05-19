@@ -9,7 +9,7 @@
 
 ##### - 代码实现
 
-[计算器(Calculator.java)](./src/main/java/com/tzuxin/datastructures/stack/Calculator.java)
+[计算器(Calculator.java)](../src/main/java/com/tzuxin/datastructures/stack/Calculator.java)
 
 
 
